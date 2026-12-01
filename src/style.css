@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; margin: 0; color: #1f2937; background: #faf7f2; }
+header { padding: 1.5rem 2rem; background: #7c4a21; color: #fff; }
+header h1 { margin: 0; }
+main { display: grid; grid-template-columns: 1fr 18rem; gap: 2rem; padding: 2rem; }
+.grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1rem; }
+.product { background: #fff; border: 1px solid #e5ddd0; border-radius: 8px; padding: 1rem; }
+button { cursor: pointer; }
+dl { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem; }
+dd { margin: 0; text-align: right; }
+@media (max-width: 700px) { main { grid-template-columns: 1fr; } }

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acme Shop</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Acme Shop</h1>
+      <p>Hand-made goods, made with care.</p>
+    </header>
+    <main>
+      <section aria-labelledby="products-title">
+        <h2 id="products-title">Products</h2>
+        <ul id="products" class="grid"></ul>
+      </section>
+      <aside aria-labelledby="cart-title">
+        <h2 id="cart-title">Cart (<span id="cart-count">0</span>)</h2>
+        <ul id="cart-lines"></ul>
+        <dl>
+          <dt>Subtotal</dt><dd id="subtotal">$0.00</dd>
+          <dt>Tax</dt><dd id="tax">$0.00</dd>
+          <dt>Total</dt><dd id="total">$0.00</dd>
+        </dl>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

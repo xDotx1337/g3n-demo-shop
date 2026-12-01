@@ -1,0 +1,22 @@
+{
+  "name": "g3n-demo-shop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Acme Shop: a tiny online shop for hand-made goods. Sample project for G3n Dash demos.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
+  }
+}
